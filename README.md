@@ -1,2 +1,5 @@
-# apex-media
-APEX HUB: public videos ready for social posting (no code, no personal data)
+# APEX HUB media
+
+Public videos ready for social posting only. No code, no personal data.
+
+- tiktok/: final TikTok videos
